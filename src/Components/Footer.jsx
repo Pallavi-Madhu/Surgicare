@@ -167,7 +167,7 @@ const Footer = () => {
         
         {/* Copyright Section */}
           <p className="text-gray-100 text-lg text-center">
-            &copy; {new Date().getFullYear()} Nandana SurgiCare. All rights reserved.
+            &copy; {new Date().getFullYear()} Nandana Surgi Care. All rights reserved.
           </p>
            </div>
     </div>

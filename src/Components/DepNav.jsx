@@ -73,10 +73,19 @@ const DepNav = () => {
             isTransitioning ? 'scale-95 opacity-80' : ''
           }`}
         >
-              <span className="relative flex items-center justify-center gap-2">
-            <Icon className="text-green-800 text-xl" />
-            {departments[currentIndex].name}  
-          </span>
+            <span className="relative flex items-center justify-center gap-4">
+              <Icon className="text-green-800 text-xl flex-shrink-0" />
+
+              <span className="text-center leading-tight">
+                {departments[currentIndex].displayName
+                  ? departments[currentIndex].displayName.map((line, index) => (
+                      <span key={index} className="block">
+                        {line}
+                      </span>
+                    ))
+                  : departments[currentIndex].name}
+              </span>
+            </span>
         </button>
 
         <button 
