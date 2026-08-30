@@ -19,7 +19,7 @@ const Navbar = () => {
 
 
 const departments = [
-  { name: "Anesthesiology and Critical Care", href: "/anesthesiology&CriticalCare" },
+  { name: "Anesthesiology and Critical Care", href: "/anesthesiology-critical-care" },
   { name: "Cardiac Surgery and Perfusion", href: "/cardiac-surgery" },
   { name: "Cardiology", href: "/cardiology" },
   { name: "General Surgery", href: "/general-surgery" },

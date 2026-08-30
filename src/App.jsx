@@ -45,7 +45,7 @@ const App = () => {
             <Route path="/general-surgery" element={<GeneralSurgery />} />
             <Route path="/plastic-surgery" element={<PlasticSurgery />} />
             <Route path="/orthopedic" element={<Orthopedic />} />
-            <Route path="/anesthesiology&CriticalCare" element={<Anesthesiology />} />
+            <Route path="/anesthesiology-critical-care" element={<Anesthesiology />} />
 
             {/* Fallback Route */}
             <Route path="*" element={<h1>404 - Page Not Found</h1>} />
